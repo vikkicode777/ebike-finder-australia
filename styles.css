@@ -84,3 +84,29 @@ footer a{color:#365746}
 /* Make the kids' bike photo prominent in the family cycling section */
 .kids-feature-photo{display:block;width:100%;max-width:760px;height:320px;object-fit:cover;object-position:center 48%;border-radius:16px;margin:0 0 28px;box-shadow:0 8px 24px rgba(35,75,55,.10)}
 @media(max-width:760px){.kids-feature-photo{height:230px}}
+
+
+/* Bright, playful toddler bikes category */
+.toddler-category{background:linear-gradient(145deg,#FFF0B8 0%,#FFE0D8 52%,#DDF4EF 100%)!important;border:2px solid #F4C86B!important}
+.toddler-category h3{color:#A94D43!important}
+.toddler-category a{color:#A94D43!important}
+.toddler-section{background:linear-gradient(135deg,#FFF4C9 0%,#FFE7E0 48%,#E1F5F0 100%)!important}
+.toddler-section .eyebrow{color:#C45D4F}
+.toddler-section h2{color:#A94D43}
+.toddler-intro{display:grid;grid-template-columns:1fr 1.1fr;gap:30px;align-items:center;background:rgba(255,255,255,.76);padding:26px;border-radius:22px;box-shadow:0 8px 25px rgba(164,92,70,.08)}
+.toddler-intro h3,.toddler-photo-row h3{font-size:1.65rem;color:#A94D43;margin:0 0 10px}
+.toddler-intro p,.toddler-photo-row p{color:#625A50}
+.toddler-feature-photo{width:100%;height:310px;object-fit:cover;object-position:center 48%;border-radius:16px}
+.toddler-button{display:inline-block;margin-top:10px;padding:13px 20px;border-radius:999px;background:#EF8C72;color:#fff!important;text-decoration:none;font-weight:800;box-shadow:0 5px 14px rgba(184,93,72,.18)}
+.toddler-photo-row{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin:24px 0}
+.toddler-photo-row>img{width:100%;height:260px;object-fit:cover;border-radius:20px;border:6px solid rgba(255,255,255,.8)}
+.toddler-spark{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#FFD45F;color:#A94D43;font-size:1.5rem}
+.toddler-tips{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.toddler-tips article{padding:22px;background:#fff;border-radius:17px;border:2px solid rgba(255,255,255,.9);box-shadow:0 5px 16px rgba(164,92,70,.07)}
+.toddler-tips article:nth-child(1){border-top:6px solid #79C8B7}
+.toddler-tips article:nth-child(2){border-top:6px solid #F2A06D}
+.toddler-tips article:nth-child(3){border-top:6px solid #F2CF58}
+.toddler-tips h3{margin-top:0;color:#A94D43}
+.toddler-tips p,.toddler-note{color:#625A50}
+.toddler-note{margin-top:22px;padding:18px 20px;background:rgba(255,255,255,.78);border-radius:14px;border-left:5px solid #79C8B7}
+@media(max-width:760px){.toddler-intro,.toddler-photo-row{grid-template-columns:1fr}.toddler-feature-photo{height:230px}.toddler-photo-row>img{height:230px}.toddler-tips{grid-template-columns:1fr}}
