@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vikkicode777.github.io/ebike-finder-australia/sitemap.xml
