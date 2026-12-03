@@ -56,3 +56,8 @@ footer a{color:#365746}
 
 /* Clear, bold uppercase navigation */
 .site-header nav a{font-weight:800;text-transform:uppercase;letter-spacing:.07em;font-size:.82rem;}
+
+
+/* Homepage hero: real photograph showing a range of bicycles in a bike shop. Header image intentionally unchanged. */
+.hero{background-image:linear-gradient(90deg,rgba(247,250,240,.96) 0%,rgba(247,250,240,.84) 40%,rgba(247,250,240,.28) 100%),url("https://images.pexels.com/photos/11075610/pexels-photo-11075610.jpeg?auto=compress&cs=tinysrgb&w=2400");background-size:cover;background-position:center 56%;}
+@media(max-width:760px){.hero{background-image:linear-gradient(90deg,rgba(247,250,240,.95) 0%,rgba(247,250,240,.78) 58%,rgba(247,250,240,.40) 100%),url("https://images.pexels.com/photos/11075610/pexels-photo-11075610.jpeg?auto=compress&cs=tinysrgb&w=1400");background-position:center 52%;}}
