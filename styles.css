@@ -52,3 +52,7 @@ footer a{color:#365746}
 .site-header .brand,.site-header nav a{color:#23483B;text-shadow:0 1px 3px rgba(255,255,255,.55);}
 .site-header .brand span{color:#477B5B;}
 @media(max-width:760px){.site-header{min-height:160px;background-position:center 48%;}}
+
+
+/* Clear, bold uppercase navigation */
+.site-header nav a{font-weight:800;text-transform:uppercase;letter-spacing:.07em;font-size:.82rem;}
