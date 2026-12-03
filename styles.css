@@ -15,3 +15,30 @@ body{font-family:Arial,sans-serif;letter-spacing:.005em}
 .section{padding-top:88px;padding-bottom:88px}.section h2{color:#173B32}.cards{gap:20px}.cards article,.guide-grid article{border:1px solid #E5E9E0;border-radius:15px;box-shadow:0 5px 18px rgba(18,59,53,.055);padding:23px;transition:transform .2s ease,box-shadow .2s ease}.cards article:hover,.guide-grid article:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(18,59,53,.11)}.category-image{border-radius:11px;background:#F0F3EC}.cards h3,.guide-grid h3{color:#173B32}.cards a,.guide-grid a{color:#315E45;text-underline-offset:4px}.cards a:hover,.guide-grid a:hover{text-decoration:underline}.dark{background:#E8EFE5}.dark .guide-grid article{background:#FAFBF8}.about{padding-top:95px;padding-bottom:95px}.disclosure{border-radius:0 12px 12px 0}footer{padding-top:30px;padding-bottom:30px}
 @media(max-width:760px){.hero{min-height:520px;padding:76px 7% 70px}.welcome-strip{grid-template-columns:1fr;gap:14px;padding:22px 7%}.welcome-strip div{align-items:flex-start;text-align:left;border-bottom:1px solid #D5E0D1;padding-bottom:12px}.welcome-strip div:last-child{border-bottom:0;padding-bottom:0}.section{padding-top:65px;padding-bottom:65px}.cards article,.guide-grid article{padding:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cards article,.guide-grid article,.button{transition:none}}
+
+/* Lighter, brighter colour refresh */
+:root{--ink:#284B40;--paper:#FFFDF7;--forest:#DDEFE3;--sage:#B9DCC5;--green:#EAF5EC;--cream:#FFFDF7}
+body{background:#FFFDF7;color:#284B40}
+.site-header{background:#F2F7EF;color:#284B40;box-shadow:0 3px 18px rgba(35,75,55,.07)}
+.site-header .brand,.site-header nav a{color:#284B40}
+.site-header .brand span{color:#6D9A7B}
+.site-header nav a:hover{color:#4F8B68}
+.hero{background-color:#EAF4E9;background-image:linear-gradient(90deg,rgba(247,250,240,.92) 0%,rgba(247,250,240,.76) 52%,rgba(247,250,240,.30) 100%),url("images/hero-bikes.svg");color:#284B40}
+.hero .eyebrow{color:#638B70}
+.hero h1{color:#284B40;text-shadow:none}
+.hero h1 em{color:#5F9672}
+.hero-copy>p:not(.eyebrow){color:#405F51}
+.button{background:#6F9F7D;color:white;box-shadow:0 7px 18px rgba(52,99,70,.15)}
+.button:hover{background:#557F63}
+.section{background:#FFFDF7}
+.section:nth-of-type(even){background:#F5F8F0}
+.section h2{color:#284B40}
+.cards article,.guide-grid article{background:#FFFFFF;border-color:#E6EDE3}
+.cards p,.guide-grid p,.about>p{color:#5D7064}
+.cards a,.guide-grid a{color:#477B5B}
+.dark{background:#EDF5E9}
+.dark .guide-grid article{background:#FFFFFF}
+.disclosure{background:#EFF6EB;border-left-color:#8AB496}
+footer{background:#E5F0E4;color:#365746}
+footer a{color:#365746}
+@media(max-width:760px){.hero{background-image:linear-gradient(90deg,rgba(247,250,240,.94),rgba(247,250,240,.74)),url("images/hero-bikes.svg")}}
