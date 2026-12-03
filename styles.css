@@ -61,3 +61,22 @@ footer a{color:#365746}
 /* Homepage hero: real photograph showing a range of bicycles in a bike shop. Header image intentionally unchanged. */
 .hero{background-image:linear-gradient(90deg,rgba(247,250,240,.96) 0%,rgba(247,250,240,.84) 40%,rgba(247,250,240,.28) 100%),url("https://images.pexels.com/photos/11075610/pexels-photo-11075610.jpeg?auto=compress&cs=tinysrgb&w=2400");background-size:cover;background-position:center 56%;}
 @media(max-width:760px){.hero{background-image:linear-gradient(90deg,rgba(247,250,240,.95) 0%,rgba(247,250,240,.78) 58%,rgba(247,250,240,.40) 100%),url("https://images.pexels.com/photos/11075610/pexels-photo-11075610.jpeg?auto=compress&cs=tinysrgb&w=1400");background-position:center 52%;}}
+
+/* Featured model cards and quick comparison table */
+.model-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.model-card{padding:0!important;overflow:hidden}
+.model-photo{display:block;width:100%;height:210px;object-fit:cover;background:#EAF2E8}
+.model-card>.eyebrow,.model-card>h3,.model-card>p,.model-card>ul{margin-left:22px;margin-right:22px}
+.model-card>.eyebrow{margin-top:20px}
+.model-card .model-price{font-weight:800;color:#315E45;font-size:1.08rem}
+.model-card ul{padding-left:20px;color:#5D7064}
+.model-card li{margin:5px 0}
+.model-card a{font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.comparison-wrap{margin-top:42px;padding:26px;background:#F2F7EF;border:1px solid #E1EADF;border-radius:16px}
+.comparison-wrap h3{margin-top:0}
+.table-scroll{overflow-x:auto}
+.model-comparison{width:100%;border-collapse:collapse;background:#fff;min-width:680px}
+.model-comparison th,.model-comparison td{padding:13px 14px;text-align:left;border-bottom:1px solid #E5EDE2}
+.model-comparison thead th{background:#E4F0E3;color:#284B40}
+.model-comparison tbody th{font-weight:700;color:#284B40}
+@media(max-width:760px){.model-grid{grid-template-columns:1fr}.model-photo{height:230px}.comparison-wrap{padding:16px}}
