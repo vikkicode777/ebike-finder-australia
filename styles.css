@@ -80,3 +80,7 @@ footer a{color:#365746}
 .model-comparison thead th{background:#E4F0E3;color:#284B40}
 .model-comparison tbody th{font-weight:700;color:#284B40}
 @media(max-width:760px){.model-grid{grid-template-columns:1fr}.model-photo{height:230px}.comparison-wrap{padding:16px}}
+
+/* Make the kids' bike photo prominent in the family cycling section */
+.kids-feature-photo{display:block;width:100%;max-width:760px;height:320px;object-fit:cover;object-position:center 48%;border-radius:16px;margin:0 0 28px;box-shadow:0 8px 24px rgba(35,75,55,.10)}
+@media(max-width:760px){.kids-feature-photo{height:230px}}
