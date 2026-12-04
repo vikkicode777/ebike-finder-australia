@@ -177,3 +177,23 @@ body{font-size:19px;line-height:1.75}
 /* Make the homepage Australian bike guide label stand out */
 .hero .eyebrow{font-weight:900;font-size:1rem;letter-spacing:.14em;color:#477B5B;text-shadow:0 1px 0 rgba(255,255,255,.35)}
 @media(max-width:760px){.hero .eyebrow{font-size:.9rem;letter-spacing:.11em}}
+
+
+/* Make YOUR AUSTRALIAN BIKE GUIDE a clear hero headline label */
+.hero .eyebrow{
+  display:inline-block;
+  margin:0 0 18px;
+  padding:11px 18px;
+  border-radius:7px;
+  background:#315E45;
+  color:#FFFFFF;
+  font-size:1.2rem;
+  font-weight:900;
+  letter-spacing:.16em;
+  line-height:1.35;
+  box-shadow:0 5px 16px rgba(35,75,55,.18);
+  border-left:5px solid #A9D2B2;
+}
+@media(max-width:760px){
+  .hero .eyebrow{font-size:1rem;padding:10px 14px;letter-spacing:.12em;margin-bottom:15px}
+}
