@@ -128,3 +128,32 @@ body{font-size:19px;line-height:1.75}
   .hero-copy>p:not(.eyebrow),.hero>p:not(.eyebrow){font-size:1.18rem}
   .section{padding-left:7%;padding-right:7%}
 }
+
+/* Compact homepage header and hero; prioritise the e-bike finder guide */
+.site-header{min-height:0;padding:13px 5%;gap:12px}
+.site-header .brand{font-size:1.85rem;line-height:1.05;letter-spacing:-.035em}
+.site-header .brand span{font-size:.72rem;letter-spacing:.22em;margin-top:3px}
+.site-header nav{gap:10px 17px}
+.site-header nav a{font-size:.76rem;letter-spacing:.045em;padding:4px 0}
+.hero{min-height:0;padding:58px 7% 62px}
+.hero-copy{max-width:720px}
+.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);margin:12px 0}
+.hero-copy>p:not(.eyebrow),.hero>p:not(.eyebrow){font-size:1.12rem;line-height:1.6;margin:16px 0}
+.welcome-strip{padding:17px 7%;gap:14px}
+.welcome-strip strong{font-size:.94rem}
+.welcome-strip span{font-size:.82rem}
+.section{padding-top:52px;padding-bottom:52px}
+.section h2{margin-bottom:22px}
+@media(max-width:760px){
+ .site-header{padding:13px 6%;gap:9px}
+ .site-header .brand{font-size:1.7rem}
+ .site-header .brand span{font-size:.68rem}
+ .site-header nav{gap:7px 13px}
+ .site-header nav a{font-size:.72rem}
+ .hero{min-height:0;padding:43px 7% 46px}
+ .hero h1{font-size:clamp(2.3rem,10vw,3.7rem)}
+ .hero-copy>p:not(.eyebrow),.hero>p:not(.eyebrow){font-size:1.06rem;line-height:1.55}
+ .welcome-strip{padding:14px 7%;gap:9px}
+ .welcome-strip div{padding-bottom:8px}
+ .section{padding-top:42px;padding-bottom:42px}
+}
