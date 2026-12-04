@@ -112,19 +112,19 @@ footer a{color:#365746}
 @media(max-width:760px){.toddler-intro,.toddler-photo-row{grid-template-columns:1fr}.toddler-feature-photo{height:230px}.toddler-photo-row>img{height:230px}.toddler-tips{grid-template-columns:1fr}}
 
 
-/* Homepage readability: slightly larger, comfortable text */
-body{font-size:18px;line-height:1.7}
-.site-header nav a{font-size:.88rem}
-.hero-copy>p:not(.eyebrow),.hero>p:not(.eyebrow){font-size:1.2rem;line-height:1.75}
-.eyebrow{font-size:.78rem}
-.cards p,.guide-grid p,.about>p{font-size:1.04rem;line-height:1.7}
-.cards h3,.guide-grid h3{font-size:1.28rem;line-height:1.3}
-.cards a,.guide-grid a{font-size:1rem}
-.button{font-size:1rem}
-.model-card li,.model-comparison th,.model-comparison td{font-size:1rem;line-height:1.55}
+/* Homepage readability: larger text on the homepage only */
+body{font-size:19px;line-height:1.75}
+.site-header nav a{font-size:.9rem}
+.hero-copy>p:not(.eyebrow),.hero>p:not(.eyebrow){font-size:1.25rem;line-height:1.8}
+.eyebrow{font-size:.82rem}
+.cards p,.guide-grid p,.about>p{font-size:1.08rem;line-height:1.75}
+.cards h3,.guide-grid h3{font-size:1.35rem;line-height:1.35}
+.cards a,.guide-grid a{font-size:1.05rem}
+.button{font-size:1.05rem}
+.model-card li,.model-comparison th,.model-comparison td{font-size:1.05rem;line-height:1.6}
 @media(max-width:760px){
-  body{font-size:17px;line-height:1.7}
-  .site-header nav a{font-size:.86rem}
-  .hero-copy>p:not(.eyebrow),.hero>p:not(.eyebrow){font-size:1.12rem}
+  body{font-size:18px;line-height:1.75}
+  .site-header nav a{font-size:.9rem}
+  .hero-copy>p:not(.eyebrow),.hero>p:not(.eyebrow){font-size:1.18rem}
   .section{padding-left:7%;padding-right:7%}
 }
