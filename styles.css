@@ -172,3 +172,8 @@ body{font-size:19px;line-height:1.75}
 .australian-guide-mark small{font-size:.58rem;letter-spacing:.12em;font-weight:800;margin-top:8px}
 @media(max-width:760px){.australian-guide-feature{padding:25px 7%;gap:15px}.australian-guide-mark{flex-basis:82px;width:82px;height:82px}.australian-guide-mark span{font-size:1.9rem}.australian-guide-mark small{font-size:.42rem}.australian-guide-feature h2{font-size:1.55rem}}
 @media(max-width:420px){.australian-guide-mark{display:none}}
+
+
+/* Make the homepage Australian bike guide label stand out */
+.hero .eyebrow{font-weight:900;font-size:1rem;letter-spacing:.14em;color:#477B5B;text-shadow:0 1px 0 rgba(255,255,255,.35)}
+@media(max-width:760px){.hero .eyebrow{font-size:.9rem;letter-spacing:.11em}}
