@@ -201,3 +201,90 @@ body{font-size:19px;line-height:1.75}
 
 /* Remove underline from the Australian e-bike guide navigation link */
 .site-header nav a.nav-featured{border-bottom:0!important}
+
+
+/* E Bike Finder Australia: navy and mint brand refresh */
+:root{
+  --ink:#102B46;
+  --paper:#F7FAF9;
+  --forest:#082B4C;
+  --sage:#59E0C2;
+  --green:#E5F8F3;
+  --cream:#F7FAF9;
+}
+body{background:#F7FAF9;color:#102B46}
+.site-header{
+  background:#082B4C!important;
+  background-image:none!important;
+  color:#fff;
+  box-shadow:0 4px 18px rgba(8,43,76,.16);
+}
+.site-header .brand,.site-header nav a{color:#fff!important;text-shadow:none}
+.site-header .brand span{color:#59E0C2!important}
+.site-header nav a:hover{color:#59E0C2!important}
+.site-header nav a.nav-featured{color:#59E0C2!important;border:0!important}
+.hero{
+  background-color:#082B4C!important;
+  background-image:linear-gradient(90deg,rgba(8,43,76,.94) 0%,rgba(8,43,76,.82) 45%,rgba(8,43,76,.36) 100%),url("https://images.pexels.com/photos/11075610/pexels-photo-11075610.jpeg?auto=compress&cs=tinysrgb&w=2400")!important;
+  color:#fff;
+}
+.hero .eyebrow{
+  background:#59E0C2!important;
+  color:#082B4C!important;
+  border-left-color:#fff!important;
+  text-shadow:none!important;
+}
+.hero h1{color:#fff}
+.hero h1 em{color:#59E0C2}
+.hero-copy>p:not(.eyebrow),.hero>p:not(.eyebrow){color:#F0FAF7}
+.button,.toddler-button{
+  background:#59E0C2!important;
+  color:#082B4C!important;
+  box-shadow:0 7px 18px rgba(8,43,76,.16);
+}
+.button:hover,.toddler-button:hover{background:#8CEBD6!important;color:#082B4C!important}
+.welcome-strip{background:#E5F8F3;border-color:#C8EEE4}
+.welcome-strip strong{color:#082B4C}
+.welcome-strip span{color:#456477}
+.australian-guide-feature{
+  background:linear-gradient(110deg,#E5F8F3 0%,#F7FAF9 65%,#D5F4EB 100%);
+  border-color:#C8EEE4;
+}
+.australian-guide-feature h2{color:#082B4C}
+.australian-guide-feature p:not(.eyebrow){color:#456477}
+.australian-guide-feature .eyebrow{color:#087D70}
+.australian-guide-mark{border-color:#59CDB5;color:#087D70;background:#F7FFFC}
+.section{background:#F7FAF9}
+.section:nth-of-type(even),.dark{background:#EAF7F3}
+.section h2,.cards h3,.guide-grid h3{color:#082B4C}
+.cards article,.guide-grid article{
+  background:#fff;
+  border-color:#D8EEE8;
+  box-shadow:0 5px 18px rgba(8,43,76,.06);
+}
+.cards p,.guide-grid p,.about>p{color:#4D6576}
+.cards a,.guide-grid a,.model-card a{color:#087D70}
+.cards a:hover,.guide-grid a:hover{color:#055C55}
+.model-card .model-price{color:#087D70}
+.comparison-wrap{background:#EAF7F3;border-color:#CDEBE2}
+.model-comparison thead th{background:#D7F3EA;color:#082B4C}
+.model-comparison tbody th{color:#082B4C}
+.disclosure{background:#E5F8F3;border-left-color:#39BFA6}
+.category-image,.model-photo{background:#E5F8F3}
+footer{background:#082B4C!important;color:#EAF7F3}
+footer a{color:#59E0C2}
+.toddler-category{
+  background:linear-gradient(145deg,#E5F8F3 0%,#D8F4EC 52%,#F7FAF9 100%)!important;
+  border:1px solid #BFE9DE!important;
+}
+.toddler-category h3,.toddler-category a,.toddler-section h2,.toddler-intro h3,.toddler-photo-row h3,.toddler-tips h3{color:#082B4C!important}
+.toddler-section{background:linear-gradient(135deg,#E5F8F3 0%,#F7FAF9 48%,#D8F4EC 100%)!important}
+.toddler-section .eyebrow{color:#087D70}
+.toddler-intro,.toddler-tips article,.toddler-note{border-color:#D8EEE8}
+.toddler-tips article:nth-child(1),.toddler-tips article:nth-child(2),.toddler-tips article:nth-child(3){border-top-color:#59E0C2}
+.toddler-spark{background:#59E0C2;color:#082B4C}
+.toddler-note{border-left-color:#59E0C2}
+@media(max-width:760px){
+ .site-header{background:#082B4C!important}
+ .hero{background-image:linear-gradient(90deg,rgba(8,43,76,.94),rgba(8,43,76,.72)),url("https://images.pexels.com/photos/11075610/pexels-photo-11075610.jpeg?auto=compress&cs=tinysrgb&w=1400")!important}
+}
