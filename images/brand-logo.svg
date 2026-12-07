@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 112" role="img" aria-labelledby="title desc">
+<title id="title">E Bike Finder Australia</title><desc id="desc">Mint electric bicycle icon beside the E Bike Finder Australia wordmark.</desc>
+<g fill="none" stroke="#59E0C2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="48" cy="70" r="25"/><circle cx="111" cy="70" r="25"/>
+<path d="M48 70 69 34 89 70H48L78 70 111 70 91 34H69M64 34h17"/>
+<path d="m78 47 10-8-2 10 9-6" stroke-width="4"/>
+<path d="M17 23 Q78 -3 141 23" stroke-width="3"/>
+</g>
+<path d="M155 14v84" stroke="#59E0C2" stroke-width="3"/>
+<text x="177" y="57" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="800" letter-spacing="-1" fill="#FFFFFF">E BIKE <tspan fill="#59E0C2">FINDER</tspan></text>
+<path d="M180 73h42m276 0h42" stroke="#59E0C2" stroke-width="3" stroke-linecap="round"/>
+<text x="280" y="94" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="8" fill="#FFFFFF">AUSTRALIA</text>
+</svg>
